@@ -85,7 +85,6 @@ Power BI: data model → DAX measures → 5-page interactive dashboard
 **Net Revenue** counts only completed orders, because a cancelled order earns nothing. The value of cancelled orders is reported separately as *Cancelled Order Value*.
 
 
-
 ### Key DAX Measures
 
 ```DAX
